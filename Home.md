@@ -19,7 +19,7 @@
 * [비교 그래프 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EB%9F%89-%EC%B6%94%EC%9D%B4(%EB%B9%84%EA%B5%90-%EA%B7%B8%EB%9E%98%ED%94%84)-%E2%98%80%EF%B8%8F) <br>
 * [발주 정보 수정](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EB%9F%89-%EC%B6%94%EC%9D%B4(%EB%B0%9C%EC%A3%BC-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)-%E2%98%80%EF%B8%8F) <br>
 
-*재고교환*
+**재고교환**
 * [홈화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%ED%99%88%ED%99%94%EB%A9%B4-%EC%A1%B0%ED%9A%8C)%F0%9F%A4%9D) <br>
 * [사용자 게시글 목록 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C)%F0%9F%A4%9D) <br>
 * [특정 게시글 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%ED%8A%B9%EC%A0%95-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C-%ED%99%94%EB%A9%B4)%F0%9F%A4%9D) <br>
