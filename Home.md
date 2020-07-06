@@ -14,6 +14,8 @@
 * [프로필 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%ED%94%84%EB%A1%9C%ED%95%84-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
 * [특정 유저 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%ED%8A%B9%EC%A0%95-%EC%9C%A0%EC%A0%80-%EC%A1%B0%ED%9A%8C%E2%9C%94%EF%B8%8F)
 * [유저 정보 삭제](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%82%AD%EC%A0%9C%E2%9C%94%EF%B8%8F)
+
+  
 **재고기록**
 * [홈화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%94%A5%EC%9E%AC%EA%B3%A0%EA%B8%B0%EB%A1%9D(%ED%99%88&%EA%B8%B0%EB%A1%9D%EC%88%98%EC%A0%95)%F0%9F%94%A5) <br>
 * [재료추가 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%94%A5%EC%9E%AC%EA%B3%A0%EA%B8%B0%EB%A1%9D(%EC%9E%AC%EB%A3%8C%EC%B6%94%EA%B0%80_%ED%99%88)%F0%9F%94%A5) <br>
