@@ -12,7 +12,9 @@
 * [이메일 인증](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D%E2%9C%94%EF%B8%8F)
 * [이메일 찾기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%B0%BE%EA%B8%B0-%E2%9C%94%EF%B8%8F)
 * [프로필 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%ED%94%84%EB%A1%9C%ED%95%84-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
-* [특정 유저 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%ED%8A%B9%EC%A0%95-%EC%9C%A0%EC%A0%80-%EC%A1%B0%ED%9A%8C%E2%9C%94%EF%B8%8F)
+* [유저 정보 전체 가져오기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%A0%84%EC%B2%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0%E2%9C%94%EF%B8%8F)
+* [유저 닉네임, 사진 가져오기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9C%A0%EC%A0%80-%EB%8B%89%EB%84%A4%EC%9E%84,-%EC%82%AC%EC%A7%84-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0%E2%9C%94%EF%B8%8F)
+* [유저 개인정보 가져오기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9C%A0%EC%A0%80-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
 * [유저 정보 삭제](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%82%AD%EC%A0%9C%E2%9C%94%EF%B8%8F)
 
   
