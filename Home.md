@@ -8,7 +8,7 @@
 * [5일간 발주 개수](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-5%EC%9D%BC%EA%B0%84-%EB%B0%9C%EC%A3%BC-%EA%B0%9C%EC%88%98%E2%9C%94%EF%B8%8F)
 * [알림 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%95%8C%EB%A6%BC-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
 * [개인 정보 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EA%B0%9C%EC%9D%B8-%EC%A0%95%EB%B3%B4-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
-* [이메일 비밀번호 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
+* [이메일 정보 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A0%95%EB%B3%B4-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
 * [이메일 인증](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D%E2%9C%94%EF%B8%8F)
 * [이메일 찾기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%B0%BE%EA%B8%B0-%E2%9C%94%EF%B8%8F)
 * [프로필 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%ED%94%84%EB%A1%9C%ED%95%84-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
