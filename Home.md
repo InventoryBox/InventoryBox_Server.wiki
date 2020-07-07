@@ -18,6 +18,10 @@
 * [발주 수량 메모 수정](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EB%B0%9C%EC%A3%BC-%EC%88%98%EB%9F%89-%EB%A9%94%EB%AA%A8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0%E2%9C%94%EF%B8%8F)
 * [보유 재고 전체 가져오기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EB%B3%B4%EC%9C%A0%EC%9E%AC%EA%B3%A0-%EC%A0%84%EC%B2%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0%E2%9C%94%EF%B8%8F)
 * [5일간 발주 개수](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-5%EC%9D%BC%EA%B0%84-%EB%B0%9C%EC%A3%BC-%EA%B0%9C%EC%88%98%E2%9C%94%EF%B8%8F)
+* [카테고리 목록 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+* [재고 아이콘 가져오기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9E%AC%EA%B3%A0-%EC%95%84%EC%9D%B4%EC%BD%98-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
+* [발주 메모 정보 가져오기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EB%B0%9C%EC%A3%BC-%EB%A9%94%EB%AA%A8-%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
+
 
 **재고기록**
 * [홈화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%94%A5%EC%9E%AC%EA%B3%A0%EA%B8%B0%EB%A1%9D(%ED%99%88&%EA%B8%B0%EB%A1%9D%EC%88%98%EC%A0%95)%F0%9F%94%A5) <br>
