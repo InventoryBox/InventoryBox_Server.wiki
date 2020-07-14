@@ -14,7 +14,7 @@
 
 
 **재고기록**
-* [홈화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%94%A5%EC%9E%AC%EA%B3%A0%EA%B8%B0%EB%A1%9D(%ED%99%88&%EA%B8%B0%EB%A1%9D%EC%88%98%EC%A0%95)%F0%9F%94%A5) <br>
+* [홈화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D-%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%ED%99%88%ED%99%94%EB%A9%B4-%EC%A1%B0%ED%9A%8C)%E2%98%80%EF%B8%8F) <br>
 * [재료추가 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%94%A5%EC%9E%AC%EA%B3%A0%EA%B8%B0%EB%A1%9D(%EC%9E%AC%EB%A3%8C%EC%B6%94%EA%B0%80_%ED%99%88)%F0%9F%94%A5) <br>
 * [기록수정 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%94%A5%EC%9E%AC%EA%B3%A0%EA%B8%B0%EB%A1%9D(%ED%99%88&%EA%B8%B0%EB%A1%9D%EC%88%98%EC%A0%95)%F0%9F%94%A5) <br>
 * [오늘 재고 기록하기 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%94%A5%EC%9E%AC%EA%B3%A0%EA%B8%B0%EB%A1%9D(%EC%98%A4%EB%8A%98-%EC%9E%AC%EA%B3%A0-%EA%B8%B0%EB%A1%9D%ED%95%98%EA%B8%B0)%F0%9F%94%A5) <br>
