@@ -7,7 +7,6 @@
 * [유저 정보 삭제](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%82%AD%EC%A0%9C%E2%9C%94%EF%B8%8F)
 
 **재고 정보**
-* [오늘 발주할 재고 목록](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%98%A4%EB%8A%98-%EB%B0%9C%EC%A3%BC%ED%95%A0-%EC%9E%AC%EA%B3%A0-%ED%99%95%EC%9D%B8-%E2%9C%94%EF%B8%8F)
 * [발주 수량 메모 수정](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EB%B0%9C%EC%A3%BC-%EC%88%98%EB%9F%89-%EB%A9%94%EB%AA%A8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0%E2%9C%94%EF%B8%8F)
 * [보유 재고 전체 가져오기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EB%B3%B4%EC%9C%A0%EC%9E%AC%EA%B3%A0-%EC%A0%84%EC%B2%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0%E2%9C%94%EF%B8%8F)
 * [5일간 발주 개수](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-5%EC%9D%BC%EA%B0%84-%EB%B0%9C%EC%A3%BC-%EA%B0%9C%EC%88%98%E2%9C%94%EF%B8%8F)
