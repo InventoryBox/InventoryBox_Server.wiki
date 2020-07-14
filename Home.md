@@ -32,7 +32,9 @@
 * [발주 정보 수정](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EB%9F%89-%EC%B6%94%EC%9D%B4(%EB%B0%9C%EC%A3%BC-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)-%E2%98%80%EF%B8%8F) <br>
 
 **재고교환**
-* [홈화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D-%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%ED%99%88%ED%99%94%EB%A9%B4-%EC%A1%B0%ED%9A%8C)%E2%98%80%EF%B8%8F) <br>
+* [홈화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%ED%99%88%ED%99%94%EB%A9%B4-%EC%A1%B0%ED%9A%8C)-%E2%98%80%EF%B8%8F)
+* [주소 업데이트](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EC%A3%BC%EC%86%8C-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)-%E2%98%80%EF%B8%8F)
+* [게시글 검색](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EA%B2%80%EC%83%89)-%E2%98%80%EF%B8%8F)
 <!-- * [사용자 게시글 목록 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C)%F0%9F%A4%9D---%EB%B3%B4%EB%A5%98) <br> -->
 * [특정 게시글 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%ED%8A%B9%EC%A0%95-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C-%ED%99%94%EB%A9%B4)%F0%9F%A4%9D) <br>
 * [특정 사용자 찜목록 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%B0%9C-%EB%AA%A9%EB%A1%9D)%F0%9F%A4%9D) <br>
@@ -41,5 +43,4 @@
 * [검색 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EA%B2%80%EC%83%89)%F0%9F%A4%9D) <br>
 * [게시글 좋아요 상태 수정](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD)%F0%9F%A4%9D) <br>
 * [게시글 거래 상태 수정](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EA%B2%8C%EC%8B%9C%EA%B8%80-%EA%B1%B0%EB%9E%98-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD)%F0%9F%A4%9D) <br>
-* [주소 업데이트](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EC%A3%BC%EC%86%8C-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)-%E2%98%80%EF%B8%8F) <br>
 * [게시글 등록](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%93%B1%EB%A1%9D)%F0%9F%A4%9D) <br>
