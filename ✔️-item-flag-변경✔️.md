@@ -28,10 +28,19 @@
     "success": true,
     "message": "flag 넣기 성공",
     "data": {
-        "result": true
+        "result": [
+            {
+                "itemIdx": 2,
+                "flag": 1
+            }
+        ]
     }
 }
 ```
+
+* ex) {{EIP}}/item/flag/2<br>
+flag 값이 0일땐 1, 1일땐 0으로 바뀜
+
 
 #### ㅤ
 ### < Fail >
