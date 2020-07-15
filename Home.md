@@ -37,7 +37,7 @@
 * [게시글 검색](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EA%B2%80%EC%83%89)-%E2%98%80%EF%B8%8F)
 <!-- * [사용자 게시글 목록 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C)%F0%9F%A4%9D---%EB%B3%B4%EB%A5%98) <br> -->
 * [특정 게시글 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%ED%8A%B9%EC%A0%95-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C-%ED%99%94%EB%A9%B4)%F0%9F%A4%9D) <br>
-* [특정 사용자 찜목록 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%B0%9C-%EB%AA%A9%EB%A1%9D)%F0%9F%A4%9D) <br>
+<!-- * [특정 사용자 찜목록 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%B0%9C-%EB%AA%A9%EB%A1%9D)%F0%9F%A4%9D) <br> -->
 * [게시글 수정 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%88%98%EC%A0%95-%ED%99%94%EB%A9%B4)) <br>
 * [게시글 등록(기본정보 불러오기)화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%93%B1%EB%A1%9D_%EA%B8%B0%EB%B3%B8%EC%A0%95%EB%B3%B4%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)%F0%9F%A4%9D) <br>
 * [검색 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EA%B2%80%EC%83%89)%F0%9F%A4%9D) <br>
