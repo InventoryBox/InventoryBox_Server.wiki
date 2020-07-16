@@ -8,7 +8,9 @@
 <img src="https://github.com/InventoryBox/InventoryBox_Server/blob/master/img/home_bottom_and.png" width="300"/>
 <br/><br/>
 
-## Request Header
+## Request 
+
+### Header
 
 ```json
 {
@@ -16,7 +18,12 @@
 }
 ```
 
-
+### Body
+```json
+{
+    "flag" : 0
+}
+``
 
 #### ㅤ
 ## Response
