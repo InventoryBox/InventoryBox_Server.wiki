@@ -21,8 +21,16 @@
 
 ```json
 {
-    "itemIdx":1,
-    "memoCnt":21
+    "itemInfo": [
+        {
+            "itemIdx": 2,
+            "memoCnt": 3
+        },
+        {
+            "itemIdx": 3,
+            "memoCnt": 1
+        }
+    ]
 }
 ```
 * item-name 입력
@@ -36,10 +44,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "재고 메모 업데이트 성공",
-    "data": {
-        "result": true
-    }
+    "message": "재고 메모 업데이트 성공"
 }
 ```
 
