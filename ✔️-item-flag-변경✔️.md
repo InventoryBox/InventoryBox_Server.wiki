@@ -34,15 +34,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "flag 넣기 성공",
-    "data": {
-        "result": [
-            {
-                "itemIdx": 2,
-                "flag": 1
-            }
-        ]
-    }
+    "message": "flag 업데이트 성공"
 }
 ```
 
