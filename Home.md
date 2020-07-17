@@ -26,10 +26,10 @@
 * [카테고리 추가](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%94%A5%EC%9E%AC%EA%B3%A0%EA%B8%B0%EB%A1%9D(%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%B6%94%EA%B0%80)%F0%9F%94%A5) <br>
 
 **재고량 추이**
-* [홈화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EB%9F%89-%EC%B6%94%EC%9D%B4(%EC%9D%B4%EB%B2%88%EC%A3%BC-%EA%B7%B8%EB%9E%98%ED%94%84_%ED%99%88)-%E2%98%80%EF%B8%8F) <br>
-* [선택적 그래프 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EB%9F%89-%EC%B6%94%EC%9D%B4(%EC%84%A0%ED%83%9D%EC%A0%81-%EA%B7%B8%EB%9E%98%ED%94%84)-%E2%98%80%EF%B8%8F) <br>
-* [비교 그래프 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EB%9F%89-%EC%B6%94%EC%9D%B4(%EB%B9%84%EA%B5%90-%EA%B7%B8%EB%9E%98%ED%94%84)-%E2%98%80%EF%B8%8F) <br>
-* [발주 정보 수정](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EB%9F%89-%EC%B6%94%EC%9D%B4(%EB%B0%9C%EC%A3%BC-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)-%E2%98%80%EF%B8%8F) <br>
+* [홈화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EB%9F%89-%EC%B6%94%EC%9D%B4(%EC%9D%B4%EB%B2%88%EC%A3%BC-%EA%B7%B8%EB%9E%98%ED%94%84_%ED%99%88)-%E2%98%80%EF%B8%8F) 
+* [선택적 그래프 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EB%9F%89-%EC%B6%94%EC%9D%B4(%EC%84%A0%ED%83%9D%EC%A0%81-%EA%B7%B8%EB%9E%98%ED%94%84)-%E2%98%80%EF%B8%8F) 
+* [비교 그래프 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EB%9F%89-%EC%B6%94%EC%9D%B4(%EB%B9%84%EA%B5%90-%EA%B7%B8%EB%9E%98%ED%94%84)-%E2%98%80%EF%B8%8F)
+* [발주 정보 수정](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EB%9F%89-%EC%B6%94%EC%9D%B4(%EB%B0%9C%EC%A3%BC-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)-%E2%98%80%EF%B8%8F)
 
 **재고교환**
 * [홈화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%98%80%EF%B8%8F-%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%ED%99%88%ED%99%94%EB%A9%B4-%EC%A1%B0%ED%9A%8C)-%E2%98%80%EF%B8%8F)
