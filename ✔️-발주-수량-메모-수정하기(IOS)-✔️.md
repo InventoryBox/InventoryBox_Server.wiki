@@ -3,7 +3,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| PUT | /item/order/memo| 발주 메모 정보 입력|
+| PUT | /item/order/memo/ios| 발주 메모 정보 입력|
 
 <br/>
 <img src="https://github.com/InventoryBox/InventoryBox_Server/blob/master/img/home_edit_number_and%20%E2%80%93%201.png" width="300"/>
