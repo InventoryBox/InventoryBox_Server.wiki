@@ -26,7 +26,6 @@
 }
 ```
 
-#### ㅤ
 ## Response
 
 ### < Success >
@@ -38,11 +37,6 @@
 }
 ```
 
-* ex) {{EIP}}/item/flag/2<br>
-flag 값이 0일땐 1, 1일땐 0으로 바뀜
-
-
-#### ㅤ
 ### < Fail >
 
 - null value
