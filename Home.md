@@ -1,6 +1,7 @@
 # BaseURL : [ec2-13-209-128-238.ap-northeast-2.compute.amazonaws.com:3000](ec2-13-209-128-238.ap-northeast-2.compute.amazonaws.com:3000)
 # EIP : [13.209.128.238:3000](13.209.128.238:3000)
 **계정관리**
+* [회원가입](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85%E2%9C%94%EF%B8%8F)
 * [로그인](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EB%A1%9C%EA%B7%B8%EC%9D%B8%E2%9C%94%EF%B8%8F) <br>
 * [이메일 인증](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D%E2%9C%94%EF%B8%8F)
 * [이메일 찾기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%B0%BE%EA%B8%B0-%E2%9C%94%EF%B8%8F)
