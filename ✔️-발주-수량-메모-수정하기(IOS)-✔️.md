@@ -52,12 +52,22 @@
 ### < Fail >
 
 
+- userIdx 오류
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "유저 인덱스가 올바르지 않습니다"
+}
+```
+
 - 데이터 누락 
 ```json
 {
     "status": 400,
     "success": false,
-    "message": "재고를 개설하는데 필요한 값이 없습니다"
+    "message": "필요한 값이 없습니다"
 }
 ```
 
