@@ -9,8 +9,8 @@
 <br/><br/>
 
 
-* flag 값은 0 혹은 1. <br/>
-0 == false( unchecked ) , 1 == true ( checked )
+* flag 값은 0 혹은 1
+* 0 == false( unchecked ) , 1 == true ( checked )
 * token 값은 필요하지 않음
 
 ## Response
