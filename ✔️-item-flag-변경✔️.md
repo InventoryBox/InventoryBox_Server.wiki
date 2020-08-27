@@ -2,29 +2,15 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| PUT | /item/flag/:itemIdx| 발주 메모 정보 입력|
+| PUT | /item/flag/:itemIdx/:flag| 발주 메모 정보 입력|
 
 <br/>
 <img src="https://github.com/InventoryBox/InventoryBox_Server/blob/master/img/home_bottom_and.png" width="300"/>
 <br/><br/>
 
-## Request 
 
-### Header
-
-```json
-{
-    "token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
-}
-```
-
-### Body
-
-```json
-{
-    "flag" : 0
-}
-```
+* flag 값은 0 혹은 1. 0 == false( unchecked ) , 1 == true ( checked )
+* token 값은 필요하지 않음
 
 ## Response
 
@@ -45,7 +31,7 @@
 {
     "status": 400,
     "success": false,
-    "message": "itemIdx가 없습니다."
+    "message": "필요한 값이 없습니다"
 }
 ```
 
