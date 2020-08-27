@@ -10,7 +10,6 @@
 
 **재고 정보**
 * 발주 수량 메모 수정: [Android](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EB%B0%9C%EC%A3%BC-%EC%88%98%EB%9F%89-%EB%A9%94%EB%AA%A8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0(Android)%E2%9C%94%EF%B8%8F) | [IOS](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EB%B0%9C%EC%A3%BC-%EC%88%98%EB%9F%89-%EB%A9%94%EB%AA%A8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0(IOS)-%E2%9C%94%EF%B8%8F)
-* [5일간 발주 개수](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-5%EC%9D%BC%EA%B0%84-%EB%B0%9C%EC%A3%BC-%EA%B0%9C%EC%88%98%E2%9C%94%EF%B8%8F)
 * [발주 메모 정보 가져오기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EB%B0%9C%EC%A3%BC-%EB%A9%94%EB%AA%A8-%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0%E2%9C%94%EF%B8%8F)
 * [재고 flag 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-item-flag-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
 
