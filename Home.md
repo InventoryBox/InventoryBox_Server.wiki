@@ -48,3 +48,5 @@
 * [게시글 좋아요 상태 수정](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD)%F0%9F%A4%9D) <br>
 * [게시글 거래 상태 수정](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EA%B2%8C%EC%8B%9C%EA%B8%80-%EA%B1%B0%EB%9E%98-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD)%F0%9F%A4%9D) <br>
 * [게시글 등록](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%93%B1%EB%A1%9D)%F0%9F%A4%9D) <br>
+* [게시글 삭제](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%94%A5%EC%9E%AC%EA%B3%A0%EA%B8%B0%EB%A1%9D(%EC%9E%AC%EB%A3%8C-%EC%82%AD%EC%A0%9C)%F0%9F%94%A5) <br>
+* [특정 게시글 화면 조회](https://github.com/InventoryBox/InventoryBox_Server/wiki/%F0%9F%A4%9D%EC%9E%AC%EA%B3%A0%EA%B5%90%ED%99%98(%ED%8A%B9%EC%A0%95-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C-%ED%99%94%EB%A9%B4)%F0%9F%A4%9D) <br>
