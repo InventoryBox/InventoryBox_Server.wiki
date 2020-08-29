@@ -5,7 +5,7 @@
 | PUT | /item/flag/:itemIdx/:flag| 발주 메모 정보 입력|
 
 <br/>
-<img src="https://github.com/InventoryBox/InventoryBox_Server/blob/master/img/home_bottom_and.png" width="300"/>
+<img src="https://github.com/InventoryBox/InventoryBox_Server/blob/develop/img/develop_home_and_auth/home_flag.png" width="300"/>
 <br/><br/>
 
 
