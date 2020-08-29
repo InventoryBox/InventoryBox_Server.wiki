@@ -6,7 +6,7 @@
 | PUT | /item/order/memo/ios| 발주 메모 정보 입력|
 
 <br/>
-<img src="https://github.com/InventoryBox/InventoryBox_Server/blob/master/img/home_edit_number_and%20%E2%80%93%201.png" width="300"/>
+<img src="https://github.com/InventoryBox/InventoryBox_Server/blob/develop/img/develop_home_and_auth/home_fix_memoCnt.png" width="300"/>
 <br/><br/>
 
 ## Request Header
