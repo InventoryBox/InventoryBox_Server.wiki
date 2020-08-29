@@ -9,8 +9,11 @@
 * [닉네임 중복 확인](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A4%91%EB%B3%B5-%ED%99%95%EC%9D%B8%E2%9C%94%EF%B8%8F)
 
 **햄버거바**
-* [유저 이메일 & 비밀번호 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9C%A0%EC%A0%80-%EC%9D%B4%EB%A9%94%EC%9D%BC-&-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
-* [유저 프로필 가져오기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9C%A0%EC%A0%80-%ED%94%84%EB%A1%9C%ED%95%84-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0%E2%9C%94%EF%B8%8F)
+* [이메일 & 비밀번호 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9C%A0%EC%A0%80-%EC%9D%B4%EB%A9%94%EC%9D%BC-&-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
+* [프로필 가져오기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EC%9C%A0%EC%A0%80-%ED%94%84%EB%A1%9C%ED%95%84-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0%E2%9C%94%EF%B8%8F)
+* [프로필 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%ED%94%84%EB%A1%9C%ED%95%84-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
+* [개인정보 가져오기)(https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0%E2%9C%94%EF%B8%8F)
+* [개인정보 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EA%B0%9C%EC%9D%B8-%EC%A0%95%EB%B3%B4-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
 
 **재고 정보**
 * 발주 수량 메모 수정: [Android](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EB%B0%9C%EC%A3%BC-%EC%88%98%EB%9F%89-%EB%A9%94%EB%AA%A8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0(Android)%E2%9C%94%EF%B8%8F) | [IOS](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EB%B0%9C%EC%A3%BC-%EC%88%98%EB%9F%89-%EB%A9%94%EB%AA%A8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0(IOS)-%E2%9C%94%EF%B8%8F)
