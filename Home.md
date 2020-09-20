@@ -1,6 +1,14 @@
+# Android ( Release )
+<hr/>
 # Domain : http://ec2.inventoryboxserver.com/
 # BaseURL : [ec2-15-164-142-207.ap-northeast-2.compute.amazonaws.com:3000](ec2-15-164-142-207.ap-northeast-2.compute.amazonaws.com:3000)
 # EIP : [15.164.142.207:3000](15.164.142.207)
+<hr/>
+# IOS
+# BaseURL : [ec2-3-35-39-236.ap-northeast-2.compute.amazonaws.com:3000](ec2-3-35-39-236.ap-northeast-2.compute.amazonaws.com)
+# EIP : [3.35.39.236:3000](3.35.39.236:3000)
+<hr/>
+
 **계정관리**
 * [회원가입](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85%E2%9C%94%EF%B8%8F)
 * [로그인](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EB%A1%9C%EA%B7%B8%EC%9D%B8%E2%9C%94%EF%B8%8F) <br>
