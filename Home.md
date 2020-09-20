@@ -1,7 +1,4 @@
-# Android ( Release )
-
-<hr/>
-
+# Android ( Release Version https 요청 )
 # Domain : http://ec2.inventoryboxserver.com/
 # BaseURL : [ec2-15-164-142-207.ap-northeast-2.compute.amazonaws.com:3000](ec2-15-164-142-207.ap-northeast-2.compute.amazonaws.com:3000)
 # EIP : [15.164.142.207:3000](15.164.142.207)
