@@ -1,12 +1,17 @@
 # Android ( Release )
+
 <hr/>
+
 # Domain : http://ec2.inventoryboxserver.com/
 # BaseURL : [ec2-15-164-142-207.ap-northeast-2.compute.amazonaws.com:3000](ec2-15-164-142-207.ap-northeast-2.compute.amazonaws.com:3000)
 # EIP : [15.164.142.207:3000](15.164.142.207)
+
 <hr/>
+
 # IOS
 # BaseURL : [ec2-3-35-39-236.ap-northeast-2.compute.amazonaws.com:3000](ec2-3-35-39-236.ap-northeast-2.compute.amazonaws.com)
 # EIP : [3.35.39.236:3000](3.35.39.236:3000)
+
 <hr/>
 
 **계정관리**
