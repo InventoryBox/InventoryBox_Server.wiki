@@ -18,6 +18,7 @@
 ## Response
 
 ### < Success >
+```json
 {
     "status": 200,
     "success": true,
@@ -99,6 +100,7 @@
         ]
     }
 }
+```
 
 #### ㅤ
 ### < Fail >
