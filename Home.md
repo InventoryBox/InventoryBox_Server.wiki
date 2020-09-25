@@ -24,7 +24,7 @@
 * [프로필 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%ED%94%84%EB%A1%9C%ED%95%84-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
 * [개인정보 가져오기](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0%E2%9C%94%EF%B8%8F)
 * [개인정보 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F-%EA%B0%9C%EC%9D%B8-%EC%A0%95%EB%B3%B4-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
-* [내가 쓴 게시글](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B2%8C%EC%8B%9C%EA%B8%80%E2%9C%94%EF%B8%8F)
+* 내가 쓴 게시글 :  [내가 쓴 게시글 android](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B2%8C%EC%8B%9C%EA%B8%80%E2%9C%94%EF%B8%8F) | [내가 쓴 게시글 ios](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B2%8C%EC%8B%9C%EA%B8%80-ios%E2%9C%94%EF%B8%8F)
 * [비밀번호 변경](https://github.com/InventoryBox/InventoryBox_Server/wiki/%E2%9C%94%EF%B8%8F--%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD%E2%9C%94%EF%B8%8F)
 
 
